@@ -242,6 +242,8 @@ footer{border-top:1px solid var(--line)}
 .btn-primary:hover,.btn-ghost:hover,.btn-outline-light:hover,.filters button:hover,.more-btn:hover{box-shadow:0 0 0 1.5px #c9c4ff,0 0 12px 2px rgba(190,184,255,.9),0 0 34px 6px rgba(124,112,255,.6)}
 .box:hover,.facts:hover{border-color:rgba(143,134,255,.4);box-shadow:0 0 28px rgba(91,79,232,.22)}
 @media (prefers-reduced-motion:reduce){.lit{animation:none!important;border-color:#8f86ff!important}}
+
+.perso-list{display:flex;flex-direction:column;gap:24px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
@@ -250,7 +252,7 @@ footer{border-top:1px solid var(--line)}
 <nav class="top" aria-label="Navigation">
   <div class="wrap">
     <a class="logo" href="#top">Nagham <span>Gani</span></a>
-    <div class="links"><a href="#apropos">Profil</a><a href="#experience">Expérience</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
+    <div class="links"><a href="#apropos">Profil</a><a href="#experience">Expérience</a><a href="#perso">Projets personnels</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
     <a class="btn btn-sm btn-light" href="CV_Nagham_Gani.pdf" target="_blank" rel="noopener">Mon CV</a>
   </div>
 </nav>
@@ -268,7 +270,7 @@ footer{border-top:1px solid var(--line)}
       </div>
       <div class="stats">
         <div><b>2</b><span>stages industriels</span></div>
-        <div><b>8</b><span>projets techniques</span></div>
+        <div><b>10</b><span>projets techniques</span></div>
         <div><b>6</b><span>logiciels d'ingénierie</span></div>
         <div><b>4</b><span>langues</span></div>
       </div>
@@ -344,7 +346,76 @@ footer{border-top:1px solid var(--line)}
   </div>
 </section>
 
-<section id="projets" style="padding-top:0">
+<section id="perso" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Initiative</div><h2>Projets personnels</h2></div><p>Deux projets menés de bout en bout, avec code, validation et rapport.</p></div>
+      <div class="perso-list">
+      <article class="proj wide">
+        <div class="split">
+          <button class="cover" type="button" data-full="perso_p1_modeshapes.png"><img src="perso_p1_modeshapes.png" alt="Déformées modales du rotor" loading="lazy"></button>
+          <div class="body">
+            <div class="meta"><span class="pill">Projet personnel</span><span>Vibrations · Maintenance prédictive · Décembre 2026</span></div>
+            <h3>Analyse vibratoire de rotors : éléments finis, détection de défauts et durée de vie résiduelle</h3>
+            <p>Chaîne complète de maintenance prédictive pour machine tournante, de la physique du rotor aux données réelles.</p>
+            <ul class="steps">
+            <li><b>Modèle éléments finis</b> en Python : poutres de Timoshenko, effets gyroscopiques, paliers orthotropes, réponse au balourd.</li>
+            <li><b>Défauts</b> (balourd, désalignement, roulements) simulés et analysés par spectre d'enveloppe.</li>
+            <li><b>Diagnostic sur données réelles</b> (banc CWRU) ; la précision chute à 42 % quand la sévérité du défaut change, limite documentée.</li>
+            <li><b>Pronostic</b> sur les essais d'endurance NASA IMS (réseau LSTM) et tableau de bord Streamlit.</li>
+            </ul>
+            <div class="kpis"><div><b>&lt; 0,1 %</b><span>écart EF / analytique</span></div><div><b>98,8 %</b><span>précision CWRU, charge non vue</span></div><div><b>≈ 15 h</b><span>erreur RUL, bague extérieure</span></div></div>
+            <div class="gal" id="rotor-gal">
+            <button type="button" data-full="perso_p1_campbell.png"><img src="perso_p1_campbell.png" alt="Diagramme de Campbell" loading="lazy"><span>Diagramme de Campbell</span></button>
+            <button type="button" data-full="perso_p1_unbalance.png"><img src="perso_p1_unbalance.png" alt="Réponse au balourd" loading="lazy"><span>Réponse au balourd</span></button>
+            <button type="button" data-full="perso_p1_ims_rul.png"><img src="perso_p1_ims_rul.png" alt="Durée de vie résiduelle (NASA IMS)" loading="lazy"><span>Durée de vie résiduelle (NASA IMS)</span></button>
+            <button type="button" class="more" data-full="perso_p1_schema.png"><img src="perso_p1_schema.png" alt="Modèle du rotor" loading="lazy"><span>Modèle du rotor</span></button>
+            <button type="button" class="more" data-full="perso_p1_validation.png"><img src="perso_p1_validation.png" alt="Validation du modèle EF" loading="lazy"><span>Validation du modèle EF</span></button>
+            <button type="button" class="more" data-full="perso_p1_cwru_confusion.png"><img src="perso_p1_cwru_confusion.png" alt="Matrices de confusion CWRU" loading="lazy"><span>Matrices de confusion CWRU</span></button>
+            <button type="button" class="more" data-full="perso_p1_ims_hi.png"><img src="perso_p1_ims_hi.png" alt="Indicateur de santé" loading="lazy"><span>Indicateur de santé</span></button>
+            <button type="button" class="more" data-full="perso_p1_dashboard_1.png"><img src="perso_p1_dashboard_1.png" alt="Tableau de bord Streamlit" loading="lazy"><span>Tableau de bord Streamlit</span></button>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm more-btn" aria-controls="rotor-gal" aria-expanded="false">Plus de photos (5)</button>
+            <figure class="vid"><video controls muted playsinline preload="metadata" src="video_rotor.mp4"></video><figcaption>Montée en vitesse, modes en précession et suivi d'un roulement jusqu'à la défaillance</figcaption></figure>
+            <div class="tags"><span>Python</span><span>Éléments finis</span><span>PyTorch</span><span>scikit-learn</span><span>Streamlit</span></div>
+            <div class="actions"><a class="btn btn-primary btn-sm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nagham.gani@etudiant-enit.utm.tn&amp;su=Demande%20du%20rapport%20-%20Analyse%20vibratoire%20de%20rotors&amp;body=Bonjour%20Nagham%2C%0A%0AJe%20souhaiterais%20recevoir%20le%20rapport%20complet%20de%20votre%20projet%20personnel%20%C2%AB%20Analyse%20vibratoire%20de%20rotors%20%C2%BB.%0A%0ACordialement%2C" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Demander le rapport PDF</a><span style="font-size:12.5px;color:var(--muted);align-self:center">Rapport confidentiel, envoyé sur demande par e-mail (<a href="mailto:nagham.gani@etudiant-enit.utm.tn?subject=Demande%20du%20rapport%20-%20Analyse%20vibratoire%20de%20rotors">autre messagerie</a>)</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj wide">
+        <div class="split">
+          <button class="cover" type="button" data-full="perso_p2_pv_0012_a10_mach.png"><img src="perso_p2_pv_0012_a10_mach.png" alt="Écoulement autour du profil NACA 0012" loading="lazy"></button>
+          <div class="body">
+            <div class="meta"><span class="pill">Projet personnel</span><span>CFD · Optimisation · Décembre 2026</span></div>
+            <h3>Optimisation aérodynamique automatisée d'un profil NACA</h3>
+            <p>Chaîne de calcul entièrement automatisée, vérifiée, validée puis utilisée pour optimiser un profil d'aile.</p>
+            <ul class="steps">
+            <li><b>Automatisation Python</b> : géométrie NACA, maillage structuré Gmsh, calcul RANS SU2 (k-ω SST), post-traitement.</li>
+            <li><b>Vérification et validation</b> : convergence en maillage, extrapolation de Richardson, comparaison aux mesures de soufflerie.</li>
+            <li><b>Optimisation bayésienne</b> (krigeage et Expected Improvement) en 47 calculs, sous contrainte de moment de tangage.</li>
+            <li>À portance égale, le gain réel n'est que d'environ 1,5 %.</li>
+            </ul>
+            <div class="kpis"><div><b>0,2 %</b><span>écart de Cd / code CFL3D (NASA)</span></div><div><b>1,3 %</b><span>écart de pente de portance / Ladson</span></div><div><b>+5,2 %</b><span>Cl/Cd à α = 4°</span></div></div>
+            <div class="gal" id="naca-gal">
+            <button type="button" data-full="perso_p2_pv_4412_te.png"><img src="perso_p2_pv_4412_te.png" alt="Recirculation au bord de fuite (NACA 4412)" loading="lazy"><span>Recirculation au bord de fuite (NACA 4412)</span></button>
+            <button type="button" data-full="perso_p2_mesh.png"><img src="perso_p2_mesh.png" alt="Maillage structuré" loading="lazy"><span>Maillage structuré</span></button>
+            <button type="button" data-full="perso_p2_pv_opt_compare.png"><img src="perso_p2_pv_opt_compare.png" alt="Profil initial et optimisés" loading="lazy"><span>Profil initial et optimisés</span></button>
+            <button type="button" class="more" data-full="perso_p2_polar0012.png"><img src="perso_p2_polar0012.png" alt="Validation NACA 0012" loading="lazy"><span>Validation NACA 0012</span></button>
+            <button type="button" class="more" data-full="perso_p2_mesh_convergence.png"><img src="perso_p2_mesh_convergence.png" alt="Convergence en maillage" loading="lazy"><span>Convergence en maillage</span></button>
+            <button type="button" class="more" data-full="perso_p2_opt_convergence.png"><img src="perso_p2_opt_convergence.png" alt="Convergence de l'optimisation" loading="lazy"><span>Convergence de l'optimisation</span></button>
+            <button type="button" class="more" data-full="perso_p2_opt_shapes.png"><img src="perso_p2_opt_shapes.png" alt="Géométries comparées" loading="lazy"><span>Géométries comparées</span></button>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm more-btn" aria-controls="naca-gal" aria-expanded="false">Plus de photos (4)</button>
+            <figure class="vid"><video controls muted playsinline preload="metadata" src="video_naca.mp4"></video><figcaption>Soufflerie numérique de 0 à 17°, recirculation au bord de fuite et optimisation pas à pas</figcaption></figure>
+            <div class="tags"><span>SU2</span><span>Gmsh</span><span>ParaView</span><span>Python</span><span>Optimisation bayésienne</span></div>
+            <div class="actions"><a class="btn btn-primary btn-sm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nagham.gani@etudiant-enit.utm.tn&amp;su=Demande%20du%20rapport%20-%20Optimisation%20a%C3%A9rodynamique%20d'un%20profil%20NACA&amp;body=Bonjour%20Nagham%2C%0A%0AJe%20souhaiterais%20recevoir%20le%20rapport%20complet%20de%20votre%20projet%20personnel%20%C2%AB%20Optimisation%20a%C3%A9rodynamique%20d'un%20profil%20NACA%20%C2%BB.%0A%0ACordialement%2C" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Demander le rapport PDF</a><span style="font-size:12.5px;color:var(--muted);align-self:center">Rapport confidentiel, envoyé sur demande par e-mail (<a href="mailto:nagham.gani@etudiant-enit.utm.tn?subject=Demande%20du%20rapport%20-%20Optimisation%20a%C3%A9rodynamique%20d'un%20profil%20NACA">autre messagerie</a>)</span></div>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Réalisations</div><h2>Projets</h2></div><p>Cliquez sur une image pour l'agrandir. Les rapports complets sont disponibles en PDF.</p></div>
     <div class="projects">
