@@ -270,7 +270,7 @@ footer{border-top:1px solid var(--line)}
       </div>
       <div class="stats">
         <div><b>2</b><span>stages industriels</span></div>
-        <div><b>10</b><span>projets techniques</span></div>
+        <div><b>11</b><span>projets techniques</span></div>
         <div><b>6</b><span>logiciels d'ingénierie</span></div>
         <div><b>4</b><span>langues</span></div>
       </div>
@@ -434,6 +434,35 @@ footer{border-top:1px solid var(--line)}
             </div>
             <div class="tags"><span>MATLAB</span><span>Python</span><span>Dynamique</span><span>Isolation vibratoire</span></div>
             <div class="actions"><a class="btn btn-primary btn-sm" href="Rapport_PFA_transmissibilite.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>Rapport PDF</a></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj wide">
+        <div class="split">
+          <button class="cover" type="button" data-full="ia_evolution.png"><img src="ia_evolution.png" alt="Évolution du RMS et du kurtosis de trois roulements" loading="lazy"></button>
+          <div class="body">
+            <div class="meta"><span class="pill">Intelligence artificielle</span><span>Maintenance prédictive · 2026</span></div>
+            <h3>IA : maintenance prédictive des roulements par analyse vibratoire</h3>
+            <p>Estimer l'état de dégradation d'un roulement jamais vu à l'apprentissage, à partir de ses seules vibrations (base XJTU-SY, 15 roulements testés jusqu'à la défaillance).</p>
+            <ul class="steps">
+              <li><b>Indicateurs vibratoires</b> : RMS, kurtosis, énergie par bandes de fréquence et analyse d'enveloppe.</li>
+              <li><b>Régression et classification</b> comparées (SVM, arbre, KNN, réseau de neurones), puis K-means et classification hiérarchique.</li>
+              <li><b>Évaluation honnête</b> : test sur des roulements jamais vus ; un découpage aléatoire donnerait 87 % au lieu de 56 % (KNN).</li>
+              <li><b>Approche en deux étapes</b> : détection du début de dégradation, puis pronostic (R² = 0,61 sur la phase dégradée).</li>
+            </ul>
+            <div class="kpis"><div><b>0,46</b><span>R² vie restante</span></div><div><b>0,57</b><span>F1 macro, 3 états</span></div><div><b>69 %</b><span>instants critiques détectés</span></div></div>
+            <div class="gal" id="ia-gal">
+              <button type="button" data-full="ia_enveloppe.png"><img src="ia_enveloppe.png" alt="Analyse d'enveloppe (BPFO / BPFI)" loading="lazy"><span>Analyse d'enveloppe (BPFO / BPFI)</span></button>
+              <button type="button" data-full="ia_regression.png"><img src="ia_regression.png" alt="Vie restante réelle et prédite" loading="lazy"><span>Vie restante réelle et prédite</span></button>
+              <button type="button" data-full="ia_confusion_best.png"><img src="ia_confusion_best.png" alt="Matrice de confusion (meilleure variante)" loading="lazy"><span>Matrice de confusion (meilleure variante)</span></button>
+              <button type="button" class="more" data-full="ia_confusion_base.png"><img src="ia_confusion_base.png" alt="Matrice de confusion (version de base)" loading="lazy"><span>Matrice de confusion (version de base)</span></button>
+              <button type="button" class="more" data-full="ia_importance.png"><img src="ia_importance.png" alt="Importance des variables" loading="lazy"><span>Importance des variables</span></button>
+              <button type="button" class="more" data-full="ia_clustering.png"><img src="ia_clustering.png" alt="K-means et dendrogramme" loading="lazy"><span>K-means et dendrogramme</span></button>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm more-btn" aria-controls="ia-gal" aria-expanded="false">Plus de photos (3)</button>
+            <div class="tags"><span>Python</span><span>scikit-learn</span><span>Traitement du signal</span><span>Jupyter</span></div>
+            <div class="actions"><a class="btn btn-primary btn-sm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nagham.gani@etudiant-enit.utm.tn&amp;su=Demande%20du%20rapport%20-%20Projet%20IA%20-%20Maintenance%20pr%C3%A9dictive%20des%20roulements&amp;body=Bonjour%20Nagham%2C%0A%0AJe%20souhaiterais%20recevoir%20le%20rapport%20de%20votre%20projet%20%C2%AB%20Projet%20IA%20-%20Maintenance%20pr%C3%A9dictive%20des%20roulements%20%C2%BB.%0A%0ACordialement%2C" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Demander le rapport PDF</a><span style="font-size:12.5px;color:var(--muted);align-self:center">Rapport confidentiel, envoyé sur demande par e-mail (<a href="mailto:nagham.gani@etudiant-enit.utm.tn?subject=Demande%20du%20rapport%20-%20Projet%20IA%20-%20Maintenance%20pr%C3%A9dictive%20des%20roulements">autre messagerie</a>)</span></div>
           </div>
         </div>
       </article>
